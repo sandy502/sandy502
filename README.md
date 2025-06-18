@@ -1,136 +1,61 @@
-<!-- ### Hi there 👋
-
-🔭 I’m currently working on my portfolio website.
-
-🌱 I’m currently learning Java Backend Development with spring-boot and related technologies.
-
-👯 I’m looking to collaborate on projects related to Java backend development, web development etc.
-
-💬 Ask me about Frontend designing, Object Oriented concepts, data structures and algorithms.
-
-😄 Pronouns: ...
-
-⚡  Fun fact: ...
-
-📫 How to reach me: sandalysingh538@gmail.com   -->
-
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Sandaly Singh</h1>
-<h3 align="center">An ingenious developer and content writer.</h3>
+<h3 align="center">Cybersecurity Enthusiast | SOC Analyst | Threat Hunter</h3>
 
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=sandy502&theme=tokyonight" alt="" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=sandy502&label=Profile%20views&color=0e75b6&style=flat" alt="" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=sandy502&theme=tokyonight"
-        alt="" /></p>
-<!-- <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img
-            src="https://github-profile-trophy.vercel.app/?username=sandy502&theme=juicyfresh&no-frame=true-ma&column=3&margin-w=15&margin-h=15"
-            alt="" /></a> </p> -->
-            
-<!-- [![trophy](https://github-profile-trophy.vercel.app/?username=sandy502&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)             -->
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=sandy502&label=Profile%20views&color=0e75b6&style=flat" alt="" /> </p>
-<p align="center"> <a href="https://twitter.com/SandalySingh" target=""><img
-            src="https://img.shields.io/twitter/follow/sandalysingh?logo=twitter&style=for-the-badge"
-            alt="" /></a> </p>
+---
 
+🚀 **About Me**
 
-- 🌱 I’m currently learning **Java Backend Development** and **Data Science**.
+I’m a dedicated **SOC Analyst (L1)** passionate about defending digital landscapes. With a background in Cyber Threat Intelligence (CTI), **Google Chronicle**, SOAR, and SIEM platforms, I specialize in real-time threat detection, security monitoring, and incident triage.
 
-- 💬 Ask me about **Data analysis, Frontend designing, Object Oriented concepts, basics of data structures and algorithms.**
+🔎 **Hands-on Experience With:**
+- **CrowdStrike Falcon**
+- **Microsoft Sentinel**
+- **Microsoft Defender**
+- **Threat Hunting & Investigation**
 
-- 😄 Pronouns: **She/her**
+💻 From building websites to protecting enterprise environments, my journey has evolved from coding to cybersecurity. I’m always eager to collaborate with like-minded professionals and teams to drive impactful security initiatives.
 
-- 📫 How to reach me **sandalysingh538@gmail.com**
+🌱 **Currently Learning:** Advanced threat analysis, incident response, and GRC frameworks to expand my cybersecurity expertise.
 
+---
 
-#### ⚡ Technologies
+📫 **Reach Me At:** sandalysingh538@gmail.com
 
-- Talk to me about:
-
-- Front-end development using HTML, Javascript, CSS, Bootstrap, UI-UX Designing.
-
-- Making for Relational Database Management Systems.
-
-- Solving Data structure and algorithm questions in Java and Python.
+---
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
     <a href="https://twitter.com/SandalySingh" target="blank"><img align="center"
             src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
-            alt="" height="30" width="40" /></a>
+            height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/sandalysingh99/" target="blank"><img align="center"
             src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-            alt="" height="30" width="40" /></a>
+            height="30" width="40" /></a>
     <a href="https://www.codechef.com/users/sandy_979" target="blank"><img align="center"
-            src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="" height="30"
-            width="40" /></a>
+            src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" height="30" width="40" /></a>
     <a href="https://www.hackerrank.com/sandaly_jics131" target="blank"><img align="center"
             src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-            alt="" height="30" width="40" /></a>
+            height="30" width="40" /></a>
     <a href="https://auth.geeksforgeeks.org/user/sandaly19jics141/" target="blank"><img align="center"
             src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg"
-            alt="" height="30" width="40" /></a>
-    <a href="https://discord.com/sandaly#5116/" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg"
-            alt="" height="30" width="40" /></a>
+            height="30" width="40" /></a>
 </p>
 
+---
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> 
-<!--             <a href="https://azure.microsoft.com/en-in/" target="_blank"> <img
-            src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40"
-            height="40" /> </a>  -->
-            <a href="https://getbootstrap.com" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-            alt="bootstrap" width="40" height="40" /> </a> 
-            <a href="https://www.cprogramming.com/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40"
-            height="40" /> </a> 
-            <a href="https://www.w3schools.com/cpp/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"
-            alt="cplusplus" width="40" height="40" /> </a> 
-            <a href="https://www.w3schools.com/css/" target="_blank">
-         <a href="https://git-scm.com/" target="_blank"> <img
-            src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> </a> 
-         <a href="https://www.w3.org/html/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-            alt="html5" width="40" height="40" /> </a> 
-         <a href="https://www.java.com" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java"
-            width="40" height="40" /> </a> 
-         <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-        target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-            alt="javascript" width="40" height="40" /> </a> 
-<!--          <a href="https://www.linux.org/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux"
-            width="40" height="40" /> </a>  -->
-         <a href="https://www.mongodb.com/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-            alt="mongodb" width="40" height="40" /> </a> 
-         <a href="https://www.mysql.com/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-            alt="mysql" width="40" height="40" /> </a> 
-         <a href="https://www.python.org" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-            alt="python" width="40" height="40" /> </a>  
-<!--             <a href="https://www.tensorflow.org" target="_blank"> <img
-            src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40"
-            height="40" /> </a> </p> -->
-                        
-<h3 align="center">"Set your heart upon your work but never on it's reward."</h3>                        
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=sandy502&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="" />
-   <img src="https://github-readme-stats.vercel.app/api?username=sandy502&show_icons=true&theme=tokyonight" /></p>
+<h3 align="center">Languages, Tools & Technologies:</h3>
+<p align="center">
+    <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
+    <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
+    <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a>
+    <a href="https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40"/></a>
+</p>
 
-<!--
-**** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<h3 align="center">📖 "Set your heart upon your work but never on its reward."</h3>
