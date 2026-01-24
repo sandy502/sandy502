@@ -8,18 +8,25 @@
 
 🚀 **About Me**
 
-I’m a dedicated **SOC Analyst (L1)** passionate about defending digital landscapes. With a background in Cyber Threat Intelligence (CTI), **Google Chronicle**, SOAR, and SIEM platforms, I specialize in real-time threat detection, security monitoring, and incident triage.
+I’m a Security Engineer focused on building and improving security platforms that help teams detect, investigate, and respond to threats at scale. My work sits at the intersection of SIEM, SOAR, and endpoint security, with hands-on experience designing detection logic, automating response workflows, and supporting real-world incident investigations.
 
-🔎 **Hands-on Experience With:**
-- **CrowdStrike Falcon**
-- **Microsoft Sentinel**
-- **Microsoft Defender**
-- **Threat Hunting & Investigation**
+🔧 What I work on
 
-💻 From building websites to protecting enterprise environments, my journey has evolved from coding to cybersecurity. I’m always eager to collaborate with like-minded professionals and teams to drive impactful security initiatives.
+Building and maintaining security workflows using Google Chronicle SIEM & SOAR
+Integrating and supporting signals from EDR, email, identity, and cloud sources
+Developing enrichment and automation logic to reduce alert noise and improve response quality
+Supporting SOC investigations through platform improvements and ad-hoc log analysis
 
-🌱 **Currently Learning:** Advanced threat analysis, incident response, and GRC frameworks to expand my cybersecurity expertise.
+🛡️ Experience with
+CrowdStrike Falcon
+Microsoft Defender & Microsoft Sentinel
+Threat investigation, alert triage, and root cause analysis
+Security automation and runbook-driven response
 
+🚀 I enjoy turning repetitive security tasks into reliable automation and helping security teams move faster without losing accuracy. Always interested in learning how large-scale security platforms are built and operated.
+
+🌱 Currently learning
+Advanced detection engineering, incident response design, and security governance fundamentals.
 ---
 
 📫 **Reach Me At:** sandalysingh538@gmail.com
