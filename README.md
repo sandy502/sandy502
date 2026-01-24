@@ -1,5 +1,5 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Sandaly Singh</h1>
-<h3 align="center">Cybersecurity Enthusiast | SOC Analyst | Threat Hunter</h3>
+<h3 align="center">Cybersecurity Enthusiast | Security Engineer | Automation Expert</h3>
 
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=sandy502&theme=tokyonight" alt="" /></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=sandy502&label=Profile%20views&color=0e75b6&style=flat" alt="" /></p>
