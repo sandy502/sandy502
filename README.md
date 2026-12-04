@@ -1,32 +1,42 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Sandaly Singh</h1>
 <h3 align="center">Cybersecurity Enthusiast | Security Engineer | Automation Expert</h3>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=sandy502&theme=tokyonight" alt="" /></p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=sandy502&label=Profile%20views&color=0e75b6&style=flat" alt="" /></p>
-
 ---
 
 🚀 **About Me**
 
-I’m a Security Engineer focused on building and improving security platforms that help teams detect, investigate, and respond to threats at scale. My work sits at the intersection of SIEM, SOAR, and endpoint security, with hands-on experience designing detection logic, automating response workflows, and supporting real-world incident investigations.
+Security Engineer with 3+ years of experience across Security Operations, SIEM/SOAR, Detection Engineering, Threat Hunting, and Security Automation, with a growing focus on Security Platform Engineering and Cloud Security.
 
-🔧 What I work on
+Hands-on experience with Microsoft Sentinel, Google Chronicle SIEM & SOAR, Microsoft Defender, CrowdStrike Falcon, Cofense, Netskope, and Cisco Secure Email Gateway, supporting enterprise security monitoring, L2 investigations, threat detection, and response.
 
-Building and maintaining security workflows using Google Chronicle SIEM & SOAR
-Integrating and supporting signals from EDR, email, identity, and cloud sources
-Developing enrichment and automation logic to reduce alert noise and improve response quality
-Supporting SOC investigations through platform improvements and ad-hoc log analysis
+Beyond SOC operations, I have worked on the engineering side of security platforms, including SIEM/SOAR deployment and configuration, Microsoft Sentinel onboarding and configuration, Bindplane/OpenTelemetry agent deployment, security telemetry pipelines, detection engineering, and Python-based security automation..
 
-🛡️ Experience with
-CrowdStrike Falcon
-Microsoft Defender & Microsoft Sentinel
-Threat investigation, alert triage, and root cause analysis
-Security automation and runbook-driven response
+ 
 
-🚀 I enjoy turning repetitive security tasks into reliable automation and helping security teams move faster without losing accuracy. Always interested in learning how large-scale security platforms are built and operated.
+Core areas:
+
+ 🔧 Security Platform Engineering | SIEM & SOAR Deployment
+
+ ⚡ Detection Engineering | KQL | YARA-L | MITRE ATT&CK
+
+ 🐍 Python Security Automation | REST APIs | LLM-assisted workflows
+
+ ☁️ Azure Security | Cloud Security | Security Telemetry
+
+ 🛡️ EDR | Email Security | Threat Detection
+
+ 🔎 L2 Incident Investigation | Threat Hunting | DFIR Collaboration
+
+ 
+
+My goal is to build and improve security platforms, telemetry pipelines, detections, and automation that make security operations more scalable, reliable, and effective.
+
+ 
+
+🚀 Open to Security Engineering, Security Platform Engineering, SIEM/SOAR Engineering, Detection Engineering, Cloud Security, Azure Security, and Cloud Platform Engineering opportunities
 
 🌱 Currently learning
-Advanced detection engineering, incident response design, and security governance fundamentals.
+Security Engineering, detection engineering, incident response design, System Design and Observability.
 ---
 
 📫 **Reach Me At:** sandalysingh538@gmail.com
@@ -35,34 +45,12 @@ Advanced detection engineering, incident response design, and security governanc
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
-    <a href="https://twitter.com/SandalySingh" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
-            height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/sandalysingh99/" target="blank"><img align="center"
             src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
             height="30" width="40" /></a>
-    <a href="https://www.codechef.com/users/sandy_979" target="blank"><img align="center"
-            src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" height="30" width="40" /></a>
-    <a href="https://www.hackerrank.com/sandaly_jics131" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-            height="30" width="40" /></a>
-    <a href="https://auth.geeksforgeeks.org/user/sandaly19jics141/" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg"
-            height="30" width="40" /></a>
-</p>
-
----
-
-<h3 align="center">Languages, Tools & Technologies:</h3>
-<p align="center">
-    <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
-    <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
-    <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a>
-    <a href="https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40"/></a>
-</p>
-
----
+   </p>
 
 
 
-<h3 align="center">📖 "Set your heart upon your work but never on its reward."</h3>
+
+
